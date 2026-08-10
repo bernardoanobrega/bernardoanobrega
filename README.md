@@ -1,6 +1,5 @@
 # Olá, eu sou o Bernardo! 👋
 
-Meu portifólio: bernardoanobrega.github.io/Portfolio/
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/bernardo-abrahão)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abrahaobernardo89@gmail.com)
 [![English B2](https://img.shields.io/badge/English-B2_Proficient-blue?style=for-the-badge)](#)
